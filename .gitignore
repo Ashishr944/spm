@@ -1,0 +1,28 @@
+.vscode/
+spm/__pycache__/
+mainapp/__pycache__/
+mainapp/migrations/__pycache__/
+db.sqlite3
+mainapp/migrations
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env
+
+# Django
+db.sqlite3
+staticfiles/
+media/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
